@@ -8,12 +8,12 @@ FRONTEND:
 5)Kur perdoruesi shtyp butonin, merr vleren e inputit,
 dergon kerkese POST te backend per te krijuar detyren,
 pas suksesit rifreskon listen e detyrave.Per secilen detyre
-ne liste, do shfaqni emrin e detyres, shtoni butonin delete,
-perodrni Fetch API per te komunikuar me backend.
+ne liste, do shfaqni emrin e detyres! Buton delete per cdo detyre,
+API per te komunikuar me backend.
 BACKEND(Nest):
-1)Krijo nje task me controller, i cili merr kerkesat HTTP.
-2)Me service ruan menaxhon logjiken.
-3)Implementoni endpoint REST API.(1.GET/Merr detyrat(listen); 
+1) tasks.contoller, i cili merr kerkesat HTTP.
+2)tasks.service ruan & menaxhon logjiken.
+3)Implementim endpoint REST API.(1.GET/Merr detyrat(listen); 
 2.POST/(Krijon nje detyre te re)
 3.Delete/(sipas ID).
 INTEGRIMI FRONTEND + BACKEND:
